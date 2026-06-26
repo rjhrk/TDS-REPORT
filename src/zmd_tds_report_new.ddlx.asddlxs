@@ -1,0 +1,58 @@
+ 
+ @Metadata.layer: #CORE
+annotate entity ZC_TDS_RPT with
+{
+  //element_name;
+  @UI.selectionField: [{ position: 10 }]
+  @UI.lineItem:       [{ position: 10}]
+  CompanyCode;
+  @UI.lineItem:       [{ position: 20 }]
+  AccountingDocument;
+  @UI.lineItem:       [{ position: 30 }]
+  FiscalYear;
+  @UI.lineItem:       [{ position: 40 }]
+  AccountingDocumentItem;
+  @UI.selectionField: [{ position: 50 }]
+  @UI.lineItem:       [{ position: 20 }]
+  PostingDate;
+  @UI.lineItem:       [{ position: 60 }]
+  DocumentRef;
+  @UI.lineItem:       [{ position: 70 }]
+  DocumentType;
+  @UI.lineItem:       [{ position: 80 }]
+  DocumentDate;
+  @UI.lineItem:       [{ position: 90 }]
+  SectionCode;
+  @UI.lineItem:       [{ position: 100 }]
+  Supplier;
+  @UI.lineItem:       [{ position: 110 }]
+  SupplierName;
+  @UI.lineItem:       [{ position: 120 }]
+  PANNumber;
+  @UI.lineItem:       [{ position: 130 }]
+  GLAccount;
+  @UI.lineItem:       [{ position: 140 }]
+  TaxType;
+  @UI.lineItem:       [{ position: 150 }]
+  TaxCode;
+  @UI.lineItem:       [{ position: 160 }]
+  TaxRate;
+  @UI.lineItem:       [{ position: 170 }]
+  CurrencyCode;
+  @UI.lineItem:       [{ position: 180 }]
+  BaseAmount;
+  @UI.lineItem:       [{ position: 190 }]
+  TaxAmount;
+  @UI.lineItem:       [{ position: 200 }]
+  DebitCreditCode;
+  @UI.lineItem:       [{ position: 210 }]
+  OffWtaxKey;
+  @UI.lineItem:       [{ position: 220 }]
+  RecipientType;
+  @UI.lineItem:       [{ position: 230 }]
+  ExemptionNumber;
+  @UI.lineItem:       [{ position: 240 }]
+  InternalChallanNumber;
+  @UI.lineItem:       [{ position: 250 }]
+  InternalChallanDate;
+}

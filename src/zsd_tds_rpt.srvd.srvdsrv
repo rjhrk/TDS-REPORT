@@ -1,0 +1,4 @@
+@EndUserText.label: 'TDS Report Service Definition'
+define service ZSD_TDS_RPT {
+  expose ZC_TDS_RPT;
+}

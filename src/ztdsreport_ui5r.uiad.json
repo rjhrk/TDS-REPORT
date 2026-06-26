@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "TDS Report Customize",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "TDS Report Customize"
+  },
+  "ui5AppDetails": {
+    "appId": "ztdsreport"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_8F532B38E74E47946C81CA1DF3530036856045CE_TM",
+    "semanticObject": "ZTDSREPORT",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_8F532B38E74E47946C81CA1DF3530036856045CE_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "TDS Report Customize"
+      }
+    }
+  ]
+}
